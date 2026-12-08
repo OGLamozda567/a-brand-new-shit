@@ -1,0 +1,6 @@
+{
+  "name": "Browser Supervisor",
+  "description": "Multi-slot headless Chromium supervisor for managing browser slots, active runs, screenshots, and manual challenge handoffs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
